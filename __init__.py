@@ -1,1 +1,1 @@
-"""Streamlit dashboard package."""
+"""Persistence layer."""

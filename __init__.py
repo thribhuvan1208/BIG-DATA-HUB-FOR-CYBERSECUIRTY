@@ -1,1 +1,1 @@
-"""Persistence layer."""
+"""Telemetry adapters and normalization."""
